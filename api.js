@@ -33,8 +33,37 @@ import {
 
 import { getSeason } from './season.js';
 
-app.get('/', (req, res) => {
-    res.status(200).json('Welcome to MAL scraper')
+const BASE_URL = "https://malscraper.koyeb.app"; 
+
+app.get("/", (req, res) => {
+  res.status(200).json({
+    message: "Welcome to MAL Scraper API 👋",
+    endpoints: {
+      "Get Season": `${BASE_URL}/anime/season`,
+      "Get Search Anime": `${BASE_URL}/anime/search?q=horimiya`,
+      "Get All Top Anime": `${BASE_URL}/anime`,
+      "Get Top Airing Anime": `${BASE_URL}/anime/airing`,
+      "Get Top Upcoming Anime": `${BASE_URL}/anime/upcoming`,
+      "Get Top Anime TV": `${BASE_URL}/anime/tv`,
+      "Get Top Anime Movie": `${BASE_URL}/anime/movie`,
+      "Get Top Anime OVA": `${BASE_URL}/anime/ova`,
+      "Get Top Anime ONA": `${BASE_URL}/anime/ona`,
+      "Get Top Anime Special": `${BASE_URL}/anime/special`,
+      "Get Most Popular Anime": `${BASE_URL}/anime/popular`,
+      "Get Most Favorite Anime": `${BASE_URL}/anime/favorite`,
+      "Get Search Manga": `${BASE_URL}/manga/search?q=kaguya`,
+      "Get All Top Manga": `${BASE_URL}/manga`,
+      "Get Top Manga": `${BASE_URL}/manga/top`,
+      "Get Top One-shot": `${BASE_URL}/manga/oneshot`,
+      "Get Top Doujinshi": `${BASE_URL}/manga/doujin`,
+      "Get Top Light Novel": `${BASE_URL}/manga/lightnovel`,
+      "Get Top Novel": `${BASE_URL}/manga/novel`,
+      "Get Top Manhwa": `${BASE_URL}/manga/manhwa`,
+      "Get Top Manhua": `${BASE_URL}/manga/manhua`,
+      "Get Most Popular Manga": `${BASE_URL}/manga/popular`,
+      "Get Most Favorite Manga": `${BASE_URL}/manga/favorite`,
+    },
+  });
 });
 
 //Season
