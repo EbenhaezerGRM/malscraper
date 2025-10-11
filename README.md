@@ -43,18 +43,18 @@ Run the following command to clone the repository, and install the dependencies:
   npm start
 ```
 
-Now the server is running on http://localhost:3000
+Now the server is running on http://localhost:5000
 
 ## Routes
 
 #### Home
-http://localhost:3000
+http://localhost:5000
 
 ## Season 
 
 #### Get Season
 
-http://localhost:3000/anime/season
+http://localhost:5000/anime/season
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -65,7 +65,7 @@ http://localhost:3000/anime/season
 
 #### Get Search Anime
 
-http://localhost:3000/anime/search?q=horimiya
+http://localhost:5000/anime/search?q=horimiya
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -77,7 +77,7 @@ http://localhost:3000/anime/search?q=horimiya
 Top airing, upcoming, tv, movie, ova, ona, special,
 most popular, most favorite
 
-http://localhost:3000/anime
+http://localhost:5000/anime
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -85,7 +85,7 @@ http://localhost:3000/anime
 
 #### Get Top Airing Anime
 
-http://localhost:3000/anime/airing
+http://localhost:5000/anime/airing
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -93,7 +93,7 @@ http://localhost:3000/anime/airing
 
 #### Get Top Upcoming Anime
 
-http://localhost:3000/anime/upcoming
+http://localhost:5000/anime/upcoming
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -101,7 +101,7 @@ http://localhost:3000/anime/upcoming
 
 #### Get Top Anime TV 
 
-http://localhost:3000/anime/tv
+http://localhost:5000/anime/tv
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -109,7 +109,7 @@ http://localhost:3000/anime/tv
 
 #### Get Top Anime Movie 
 
-http://localhost:3000/anime/movie
+http://localhost:5000/anime/movie
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -117,7 +117,7 @@ http://localhost:3000/anime/movie
 
 #### Get Top Anime OVA 
 
-http://localhost:3000/anime/ova
+http://localhost:5000/anime/ova
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -125,7 +125,7 @@ http://localhost:3000/anime/ova
 
 #### Get Top Anime ONA 
 
-http://localhost:3000/anime/ona
+http://localhost:5000/anime/ona
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -133,7 +133,7 @@ http://localhost:3000/anime/ona
 
 #### Get Top Anime Special 
 
-http://localhost:3000/anime/special
+http://localhost:5000/anime/special
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -141,7 +141,7 @@ http://localhost:3000/anime/special
 
 #### Get Most Popular Anime
 
-http://localhost:3000/anime/popular
+http://localhost:5000/anime/popular
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -149,7 +149,7 @@ http://localhost:3000/anime/popular
 
 #### Get Most Favorite Anime
 
-http://localhost:3000/anime/favorite
+http://localhost:5000/anime/favorite
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -159,7 +159,7 @@ http://localhost:3000/anime/favorite
 
 #### Get Search Manga 
 
-http://localhost:3000/manga/search?q=kaguya
+http://localhost:5000/manga/search?q=kaguya
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -171,7 +171,7 @@ http://localhost:3000/manga/search?q=kaguya
 Top manga, one-shot, doujinshi, light novel, novel, manhwa, 
 manhua, most popular, most favorite
 
-http://localhost:3000/manga
+http://localhost:5000/manga
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -179,7 +179,7 @@ http://localhost:3000/manga
 
 #### Get Top Manga
 
-http://localhost:3000/manga/top
+http://localhost:5000/manga/top
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -187,7 +187,7 @@ http://localhost:3000/manga/top
 
 #### Get Top One-shot
 
-http://localhost:3000/manga/oneshot
+http://localhost:5000/manga/oneshot
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -195,7 +195,7 @@ http://localhost:3000/manga/oneshot
 
 #### Get Top Doujinshi
 
-http://localhost:3000/manga/doujin
+http://localhost:5000/manga/doujin
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -203,7 +203,7 @@ http://localhost:3000/manga/doujin
 
 #### Get Top Light Novel
 
-http://localhost:3000/manga/lightnovel
+http://localhost:5000/manga/lightnovel
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -211,7 +211,7 @@ http://localhost:3000/manga/lightnovel
 
 #### Get Top Novel
 
-http://localhost:3000/manga/novel
+http://localhost:5000/manga/novel
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -219,7 +219,7 @@ http://localhost:3000/manga/novel
 
 #### Get Top Manhwa
 
-http://localhost:3000/manga/manhwa
+http://localhost:5000/manga/manhwa
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -227,7 +227,7 @@ http://localhost:3000/manga/manhwa
 
 #### Get Top Manhua
 
-http://localhost:3000/manga/manhua
+http://localhost:5000/manga/manhua
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -235,7 +235,7 @@ http://localhost:3000/manga/manhua
 
 #### Get Most Popular Manga
 
-http://localhost:3000/manga/popular
+http://localhost:5000/manga/popular
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
@@ -243,7 +243,7 @@ http://localhost:3000/manga/popular
 
 #### Get Most Favorite Manga
 
-http://localhost:3000/manga/favorite
+http://localhost:5000/manga/favorite
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
